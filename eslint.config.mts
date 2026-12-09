@@ -1,3 +1,4 @@
+// For more info, see https://github.com/storybookjs/eslint-plugin-storybook#configuration-flat-config-format
 import { fileURLToPath } from 'node:url';
 
 import js from '@eslint/js';
@@ -9,6 +10,7 @@ import promise from 'eslint-plugin-promise';
 import react from 'eslint-plugin-react';
 import reactHooks from 'eslint-plugin-react-hooks';
 import simpleImportSort from 'eslint-plugin-simple-import-sort';
+import storybook from 'eslint-plugin-storybook';
 import unusedImports from 'eslint-plugin-unused-imports';
 import tseslint from 'typescript-eslint';
 
@@ -38,12 +40,12 @@ export default [
   eslintReact.configs['recommended-typescript'],
   prettierConfig,
 
-  // Root Eslint
+  // Root ESLint
   {
     files: ['**/*.{ts,tsx,mts,cts}'],
     languageOptions: {
       parserOptions: {
-        project: './tsconfig.eslint.json',
+        projectService: false,
         tsconfigRootDir: rootDir,
       },
     },
@@ -55,6 +57,7 @@ export default [
     languageOptions: {
       parserOptions: {
         project: './apps/mobile/tsconfig.json',
+        projectService: false,
         tsconfigRootDir: rootDir,
       },
     },
@@ -161,13 +164,11 @@ export default [
     },
   },
   {
-    files: ['eslint.config.mts', 'apps/mobile/**/*.{ts,tsx}'],
+    files: ['apps/mobile/**/*.{ts,tsx}'],
     rules: {
       '@typescript-eslint/no-floating-promises': 'error',
-      '@typescript-eslint/no-misused-promises': [
-        'warn',
-        { checksVoidReturn: false },
-      ],
+      '@typescript-eslint/no-misused-promises': ['warn', { checksVoidReturn: false }],
     },
   },
+  ...storybook.configs['flat/recommended'],
 ];

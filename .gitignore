@@ -25,3 +25,8 @@ Thumbs.db
 
 #Logs
 *.log
+
+# Vitest reports and artifacts
+.vitest/
+*storybook.log
+storybook-static

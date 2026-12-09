@@ -1,0 +1,28 @@
+import preview from '../.storybook/preview';
+import { Header } from './Header';
+
+const meta = preview.meta({
+  component: Header,
+  // This component will have an automatically generated Autodocs entry: https://storybook.js.org/docs/writing-docs/autodocs
+  tags: ['autodocs'],
+  title: 'Example/Header',
+});
+
+export const LoggedIn = meta.story({
+  args: {
+    onCreateAccount: () => {},
+    onLogin: () => {},
+    onLogout: () => {},
+    user: {
+      name: 'Jane Doe',
+    },
+  },
+});
+
+export const LoggedOut = meta.story({
+  args: {
+    onCreateAccount: () => {},
+    onLogin: () => {},
+    onLogout: () => {},
+  },
+});

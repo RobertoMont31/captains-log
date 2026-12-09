@@ -10,9 +10,11 @@
     "typecheck": "pnpm -r --if-present typecheck",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "pnpm -r test",
-    "test:watch": "pnpm -r test:watch",
-    "prepare": "husky && husky install"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "husky && husky install",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "devDependencies": {
     "@eslint-react/eslint-plugin": "^5.30.5",
@@ -20,6 +22,7 @@
     "@types/eslint-plugin-promise": "^7.3.0",
     "@types/node": "^26.6.6",
     "@types/react": "~19.3.0",
+    "cypress": "^16.5.1",
     "eslint": "^10.15.0",
     "eslint-config-expo": "^58.0.4",
     "eslint-config-prettier": "^10.1.8",
@@ -38,10 +41,41 @@
     "lint-staged": "^17.6.1",
     "prettier": "^3.0.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^5.1.2",
+    "storybook": "^11.0.3",
+    "@storybook/react-native-web-vite": "^11.0.3",
+    "@chromatic-com/storybook": "latest",
+    "@storybook/addon-vitest": "^11.0.3",
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/addon-docs": "^11.0.3",
+    "vite": "latest",
+    "react-native-web": "latest",
+    "eslint-plugin-storybook": "^11.0.3",
+    "@vitest/browser-playwright": "5.1.2",
+    "@vitest/coverage-v8": "5.1.2",
+    "playwright": "latest"
   },
   "lint-staged": {
     "*.js": "eslint --cache --fix",
-    "*.{js,css,md}": "prettier --write"
+    "*.{js,css,md,ts}": "prettier --write",
+    "**/*": "prettier --write --ignore-unknown"
+  },
+  "imports": {
+    "#.storybook/preview": "./.storybook/preview.tsx"
+  },
+  "dependencies": {
+    "react-native-safe-area-context": "latest",
+    "@react-native-async-storage/async-storage": "latest",
+    "@react-native-community/datetimepicker": "latest",
+    "@react-native-community/slider": "latest",
+    "react-native-reanimated": "latest",
+    "react-native-worklets": "latest",
+    "react-native-gesture-handler": "latest",
+    "@gorhom/bottom-sheet": "latest",
+    "react-native-svg": "latest",
+    "@storybook/react-native": "^11.0.1",
+    "@storybook/react-native-ui-lite": "^11.0.1",
+    "storybook": "^11.0.3"
   }
 }

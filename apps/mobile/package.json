@@ -1,5 +1,5 @@
 {
-  "name": "mobile",
+  "name": "@captains-log/mobile",
   "version": "1.0.0",
   "main": "expo-router/entry",
   "scripts": {
@@ -20,5 +20,8 @@
     "react-native": "0.88.1",
     "react-native-web": "^0.21.4"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@testing-library/react-native": "^14.1.1"
+  }
 }
