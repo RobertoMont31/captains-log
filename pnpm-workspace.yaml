@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+
+allowBuilds:
+  cypress: true
+  esbuild: true
+ignoreWorkspaceRootCheck: true
