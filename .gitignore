@@ -30,3 +30,6 @@ Thumbs.db
 .vitest/
 *storybook.log
 storybook-static
+
+#Build artifacts
+tsconfig.tsbuildinfo
