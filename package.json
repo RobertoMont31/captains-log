@@ -63,19 +63,5 @@
   },
   "imports": {
     "#.storybook/preview": "./.storybook/preview.tsx"
-  },
-  "dependencies": {
-    "react-native-safe-area-context": "latest",
-    "@react-native-async-storage/async-storage": "latest",
-    "@react-native-community/datetimepicker": "latest",
-    "@react-native-community/slider": "latest",
-    "react-native-reanimated": "latest",
-    "react-native-worklets": "latest",
-    "react-native-gesture-handler": "latest",
-    "@gorhom/bottom-sheet": "latest",
-    "react-native-svg": "latest",
-    "@storybook/react-native": "^11.0.1",
-    "@storybook/react-native-ui-lite": "^11.0.1",
-    "storybook": "^11.0.3"
   }
 }

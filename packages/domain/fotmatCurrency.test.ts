@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 
+import { formatCurrency } from './formatCurrency';
+
 describe('formatCurrency', () => {
   it('formats an amount', () => {
-    expect(100).toBe(100);
+    expect(formatCurrency()).toBe('MXN');
   });
 });
