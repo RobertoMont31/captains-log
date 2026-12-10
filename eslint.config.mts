@@ -129,18 +129,9 @@ export default [
         },
       ],
       'prefer-const': 'error',
-      'prettier/prettier': [
-        'error',
-        {
-          arrowParens: 'always',
-          bracketSpacing: true,
-          printWidth: 80,
-          semi: true,
-          singleQuote: true,
-          tabWidth: 2,
-          trailingComma: 'all',
-        },
-      ],
+      // Options come from .prettierrc (usePrettierrc default) so ESLint and the
+      // CLI `prettier` / husky lint-staged enforce one identical style.
+      'prettier/prettier': 'error',
       'promise/prefer-await-to-then': 'error',
       'react-hooks/exhaustive-deps': 'error',
       'react-hooks/rules-of-hooks': 'error',
